@@ -21,8 +21,8 @@
     "framer-motion": "^12.6.5",
     "lottie-react": "^2.4.1",
     "lucide-react": "^0.487.0",
-    "mongoose": "^8.13.2",
-    "next": "15.5.2",
+    "mongoose": "^9.13.3",
+    "next": "15.5.29",
     "next-auth": "^5.0.0-beta.25",
     "react": "19.1.0",
     "react-dom": "19.1.0",
@@ -32,7 +32,7 @@
     "react-simple-star-rating": "^5.1.7",
     "react-vertical-timeline-component": "^3.6.0",
     "resend": "^4.2.0",
-    "sharp": "^0.34.1",
+    "sharp": "^0.35.6",
     "tailwind-merge": "^3.2.0",
     "typed.js": "^2.1.0"
   },
@@ -50,6 +50,7 @@
   },
   "overrides": {
     "@types/react": "19.1.1",
-    "@types/react-dom": "19.1.2"
+    "@types/react-dom": "19.1.2",
+    "postcss": "^8.5.23"
   }
 }
